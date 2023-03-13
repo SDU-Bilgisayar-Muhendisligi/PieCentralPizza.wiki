@@ -15,5 +15,5 @@
 14. Ürün detay (Zehra Çakır)  
 
 # Gereksinim Dağılımları
-1. [Yusuf Dağdeviren'in Gereksinimleri](#)  
+1. [Yusuf Dağdeviren'in Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Yusuf-Da%C4%9Fdeviren'in-Gereksinimleri)  
 2. [Zehra Çakır'ın Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Zehra-%C3%87ak%C4%B1r'%C4%B1n-Gereksinimleri)
