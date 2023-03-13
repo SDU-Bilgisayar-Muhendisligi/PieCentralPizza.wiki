@@ -1,5 +1,5 @@
 # PieCentral Pizza
----
+
 **Proje Tanımı:**  PieCentral Pizza isimli global yemek sitemiz, müşterilere çevrimiçi olarak pizza ve diğer yemekleri sipariş etme, favori ürünleri belirleme gibi birçok farklı işlev sunan bir web sitesidir. Müşteriler, PieCentral Pizza web sitesi üzerinden siparişlerini kontrol edebilir, geçmiş siparişlerini görüntüleyebilirler. PieCentral Pizza olarak müşterilerimizin beklentilerini en üst seviyede karşılamayı hedefliyoruz. Her zaman en iyi fiyatlarla, kaliteli ürünleri müşterilerimize sunmak için çalışıyoruz ve müşteri memnuniyeti bizim için her zaman önceliklidir. PieCentral Pizza web sitesi, modern ve kullanıcı dostu bir arayüze sahip olması sayesinde müşterilere kolay bir online deneyim sunar ve bu da müşteri memnuniyetini artırır. Sitemize hoş geldiniz, PieCentral Pizza olarak sizlere en iyi hizmeti sunmak için buradayız!
 
 **Proje Kategorisi:** E-Ticaret
