@@ -10,6 +10,6 @@
 
 **Proje Ekibi:** Zehra Çakır, Yusuf Dağdeviren
 
-1. [Proje Planı](#)
+1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Proje-Plan%C4%B1)
 2. [Gereksinim Analizi](#)
 
