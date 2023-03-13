@@ -4,7 +4,7 @@
 
 **Proje Kategorisi:** E-Ticaret
 
-**Referans Uygulama:** www.pizzahut.com.tr
+**Referans Uygulama:** [pizzahut.com.tr](https://www.pizzahut.com.tr/)
 
 **Grup Adı:** microlium
 
