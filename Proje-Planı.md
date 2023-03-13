@@ -1,0 +1,1 @@
+![projePlani](https://github.com/YusufDagdeviren/Consulting-Site/blob/main/Photos/yeniProjePlani.png)
