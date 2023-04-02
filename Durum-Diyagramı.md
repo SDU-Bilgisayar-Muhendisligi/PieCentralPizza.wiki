@@ -1,0 +1,1 @@
+![durumDiyagrami](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/blob/main/wiki/KullanimSenaryosuDiyagrami.png)
