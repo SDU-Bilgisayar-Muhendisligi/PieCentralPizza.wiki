@@ -1,0 +1,1 @@
+![veritabaniDiyagrami](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/blob/main/wiki/VeritabaniDiyagrami.png)
