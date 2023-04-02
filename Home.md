@@ -11,5 +11,8 @@
 **Proje Ekibi:** Zehra Çakır, Yusuf Dağdeviren
 
 1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Proje-Plan%C4%B1)
-2. [Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Gereksinim-Analizi)
+2. [Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Gereksinim-Analizi)  
+3. [Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Durum-Diyagram%C4%B1)  
+4. [Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Durum-Senaryolar%C4%B1)  
+5. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Veritaban%C4%B1-Diyagram%C4%B1)
 
