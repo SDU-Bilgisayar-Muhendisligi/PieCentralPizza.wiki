@@ -1,1 +1,2 @@
 [Zehra Çakır Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/blob/main/wiki/ZehraCakirKullaniciSenaryosu.pdf)
+[Yusuf Dağdeviren Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/blob/main/wiki/YusufDagdevirenKullaniciSenaryosu.pdf)
