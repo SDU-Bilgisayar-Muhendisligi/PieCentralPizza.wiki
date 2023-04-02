@@ -1,0 +1,1 @@
+[Zehra Çakır Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/blob/main/wiki/ZehraCakirKullaniciSenaryosu.pdf)
