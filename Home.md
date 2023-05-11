@@ -14,5 +14,6 @@
 2. [Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Gereksinim-Analizi)  
 3. [Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Durum-Diyagram%C4%B1)  
 4. [Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Durum-Senaryolar%C4%B1)  
-5. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Veritaban%C4%B1-Diyagram%C4%B1)
+5. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Veritaban%C4%B1-Diyagram%C4%B1)  
+6. [Front-End](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Front-End)
 
