@@ -1,7 +1,7 @@
 **Back-End Çatısı:** Express.Js  
-**Veritabanı:** Mongo Db.  
-Rest Api Kullanıldı.  
-Docker Kullanılmadı.  
+**Veritabanı:** Mongo Db  
+Rest Api Kullanıldı  
+Docker Kullanılmadı    
 
 # Yusuf Dağdeviren Back-End Çalışması
 1. Kayıt olma (Yusuf Dağdeviren)  
