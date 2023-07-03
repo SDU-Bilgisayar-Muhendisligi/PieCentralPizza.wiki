@@ -1,4 +1,4 @@
-**Back-End Çatısı:** Express.Js.  
+**Back-End Çatısı:** Express.Js  
 **Veritabanı:** Mongo Db.  
 Rest Api Kullanıldı.  
 Docker Kullanılmadı.  
