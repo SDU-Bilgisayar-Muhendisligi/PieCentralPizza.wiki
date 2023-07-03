@@ -17,3 +17,4 @@
 5. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Veritaban%C4%B1-Diyagram%C4%B1)  
 6. [Front-End](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Front-End)
 7. [Back-End](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Back-End)
+8. [Test](https://github.com/SDU-Bilgisayar-Muhendisligi/PieCentralPizza/wiki/Test)
