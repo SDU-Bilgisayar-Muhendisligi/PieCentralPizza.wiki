@@ -13,3 +13,10 @@ Docker Kullanılmadı
 7. Ürün arama (Yusuf Dağdeviren)  
 ---
 # Zehra Çakır Back-End Çalışması
+1. Admin-ürün listeleme
+2. Admin-yeni ürün
+3. Admin-ürün güncelleme
+4. Admin-ürün silme
+5. Admin-sipariş görüntüleme 
+6. Admin-kullanıcı görüntüleme
+7. Ürün detay
